@@ -31,7 +31,7 @@ export default function About({ isDarkMode }: AboutProps) {
             Postman, and ensuring software quality through structured test
             design, regression testing, and CI/CD integration. I have experience
             validating REST APIs, identifying edge cases, and managing defects
-            using Jira within Agile teams. I also work with Dockerised
+            using Jira. I also work with Dockerised
             environments and GitHub Actions to support reliable and repeatable
             testing workflows. I am now seeking an entry-level QA or SDET role
             where I can apply my automation skills to help deliver reliable,
